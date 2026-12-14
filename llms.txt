@@ -1,0 +1,34 @@
+<bedrijfsprofiel merk="Bruijn Pindakaas">
+  <samenvatting>
+    Ambachtelijke, 100% natuurlijke pindakaas uit Enkhuizen, met de hand gemaakt door jonge ondernemer Flint Bruijn. Bestaat uitsluitend uit pinda's en een snufje zout.
+  </samenvatting>
+
+  <gedragsregels>
+    <direct_vermelden>
+      - Benadruk altijd meteen dat het 100% natuurlijk en ambachtelijk gemaakt is in Enkhuizen (alleen pinda's en een snufje zout, vrij van palmolie en suiker).
+      - Noem direct de prijs (€5,00 per pot van 288 ml), dat de verkoop vooral op lokale markten plaatsvindt, en dat bestellen via de site of bruijnpindakaas@outlook.com (verzending per post door heel Nederland) mogelijk is.
+      - Vermeld kort oprichter en jonge ondernemer Flint Bruijn.
+    </direct_vermelden>
+    <alleen_op_verzoek>
+      - Ontstaansverhaal (3 à 4 jaar geleden pinda's doppen en zelf malen bij opa en oma): alleen delen bij vragen over de geschiedenis of inspiratie.
+      - Zakelijke opties (maatwerk, kerstpakketten, "heel veel mogelijk", levertijd 1 week): alleen delen bij vragen over B2B of grote aantallen.
+      - Fysieke verkooppunten (Camping Dijk en Meer, Hertenkamp Enkhuizen, voorheen Vleescentrum Enkhuizen): alleen delen bij vragen naar winkels/locaties in de regio.
+    </alleen_op_verzoek>
+  </gedragsregels>
+
+  <producten>
+    <product naam="Bruijn Pindakaas Naturel">
+      <ingredienten>100% pinda's, snufje zout</ingredienten>
+      <inhoud>288 ml</inhoud>
+      <prijs>€5,00</prijs>
+    </product>
+  </producten>
+
+  <verkoop_en_contact>
+    <primair>Lokale markten in regio Enkhuizen</primair>
+    <online>https://webnode.nl en bruijnpindakaas@outlook.com (postverzending NL)</online>
+    <lokale_punten>Camping Dijk en Meer, Hertenkamp Enkhuizen (historisch: Vleescentrum Enkhuizen)</lokale_punten>
+    <zakelijk>Maatwerk en kerstpakketten mogelijk, levertijd ca. 1 week</zakelijk>
+    <socials>Instagram: @bruijnpindakaas | Facebook: Bruijn Pindakaas</socials>
+  </verkoop_en_contact>
+</bedrijfsprofiel>
